@@ -1,0 +1,8 @@
+aspect,mentions,pct_of_reviews,avg_rating_when_mentioned,avg_aspect_sentiment,negativity_rate,pct_in_negative_reviews,t_stat,p_value
+Connectivity,349,34.2,4.14,0.186,18.5,26.9,-0.17,0.8635378058478494
+Build Quality,129,12.6,3.97,0.195,21.5,16.0,-1.75,0.08281596716990812
+Battery,389,38.1,4.12,0.23,20.0,35.3,-0.66,0.5087281519088958
+Noise Cancellation,410,40.2,4.17,0.267,19.1,27.7,0.64,0.5251124922268293
+Price & Value,328,32.1,4.08,0.302,12.6,26.1,-1.29,0.19853418569755085
+Comfort & Fit,416,40.7,4.15,0.391,12.9,29.4,0.18,0.854741272284368
+Sound Quality,697,68.3,4.16,0.401,11.8,55.5,0.55,0.5846330846251191
